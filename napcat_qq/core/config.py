@@ -59,7 +59,7 @@ class ConfigManager:
         if path is not None:
             candidates.append(Path(path).expanduser())
         else:
-            repo_root = Path(__file__).resolve().parent.parent
+            repo_root = Path(__file__).resolve().parents[2]
             candidates.extend(
                 [
                     repo_root / "config.toml",

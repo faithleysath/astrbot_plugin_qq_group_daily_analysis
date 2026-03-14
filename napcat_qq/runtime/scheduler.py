@@ -8,12 +8,12 @@ from zoneinfo import ZoneInfo
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
 from apscheduler.triggers.cron import CronTrigger
 
-from .adapter import NapCatQQAdapter
-from .config import ConfigManager
-from .log import logger
-from .reporting import ReportDispatcher
-from .service import DailyAnalysisService
-from .trace import TraceContext
+from ..analysis.service import DailyAnalysisService
+from ..core.config import ConfigManager
+from ..core.log import logger
+from ..core.trace import TraceContext
+from ..integration.adapter import NapCatQQAdapter
+from ..output.reporting import ReportDispatcher
 
 
 class AnalysisScheduler:

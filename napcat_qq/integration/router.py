@@ -6,11 +6,11 @@ from dataclasses import dataclass
 
 from napcat.types.events import GroupMessageEvent
 
-from .config import ConfigManager
-from .log import logger
-from .reporting import ReportDispatcher
-from .service import DailyAnalysisService
-from .trace import TraceContext
+from ..analysis.service import DailyAnalysisService
+from ..core.config import ConfigManager
+from ..core.log import logger
+from ..core.trace import TraceContext
+from ..output.reporting import ReportDispatcher
 
 
 @dataclass(slots=True)

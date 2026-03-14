@@ -11,8 +11,8 @@ from typing import Any
 from napcat import NapCatClient
 from napcat.types.messages import Image, Reply, Text
 
-from .log import logger
-from .message_types import MessageContent, MessageContentType, UnifiedMessage
+from ..core.log import logger
+from ..core.message_types import MessageContent, MessageContentType, UnifiedMessage
 
 
 class NapCatQQAdapter:

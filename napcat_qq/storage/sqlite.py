@@ -9,8 +9,8 @@ import sqlite3
 from pathlib import Path
 from typing import Any
 
-from .incremental import IncrementalBatch
-from .log import logger
+from ..analysis.incremental import IncrementalBatch
+from ..core.log import logger
 
 
 class SqliteStore:

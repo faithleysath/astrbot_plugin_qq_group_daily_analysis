@@ -8,16 +8,16 @@ from pathlib import Path
 from napcat import NapCatClient
 from napcat.types.events import GroupMessageEvent
 
-from .adapter import NapCatQQAdapter
-from .config import ConfigManager
-from .log import configure_logging, logger
-from .openai_client import OpenAIAnalysisClient
-from .persistence import SqliteStore
-from .providers import NoopAnalysisProvider, OpenAIAnalysisProvider
-from .reporting import PlaywrightReportRenderer, ReportDispatcher
-from .router import GroupCommandRouter
+from ..analysis.openai_client import OpenAIAnalysisClient
+from ..analysis.providers import NoopAnalysisProvider, OpenAIAnalysisProvider
+from ..analysis.service import DailyAnalysisService
+from ..core.config import ConfigManager
+from ..core.log import configure_logging, logger
+from ..integration.adapter import NapCatQQAdapter
+from ..integration.router import GroupCommandRouter
+from ..output.reporting import PlaywrightReportRenderer, ReportDispatcher
+from ..storage.sqlite import SqliteStore
 from .scheduler import AnalysisScheduler
-from .service import DailyAnalysisService
 
 
 @dataclass(slots=True)

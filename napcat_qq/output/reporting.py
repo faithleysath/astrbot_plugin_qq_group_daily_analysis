@@ -16,11 +16,11 @@ from jinja2 import Environment, FileSystemLoader, TemplateNotFound, select_autoe
 from markupsafe import Markup
 from playwright.async_api import async_playwright
 
-from .adapter import NapCatQQAdapter
-from .config import ConfigManager
-from .log import logger
-from .service import DailyAnalysisOutcome
-from .trace import TraceContext
+from ..analysis.service import DailyAnalysisOutcome
+from ..core.config import ConfigManager
+from ..core.log import logger
+from ..core.trace import TraceContext
+from ..integration.adapter import NapCatQQAdapter
 
 
 class TemplateReportBuilder:

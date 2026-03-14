@@ -9,9 +9,9 @@ from typing import Any
 
 from openai import AsyncOpenAI, DefaultAioHttpClient
 
+from ..core.config import ConfigManager
+from ..core.log import logger
 from .analytics import TokenUsage
-from .config import ConfigManager
-from .log import logger
 
 
 @dataclass(slots=True)

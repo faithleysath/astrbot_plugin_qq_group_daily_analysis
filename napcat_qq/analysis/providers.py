@@ -7,9 +7,9 @@ import json
 import re
 from typing import Any
 
+from ..core.config import ConfigManager
+from ..core.log import logger
 from .analytics import GoldenQuote, SummaryTopic, TokenUsage, UserTitle
-from .config import ConfigManager
-from .log import logger
 from .openai_client import OpenAIAnalysisClient
 
 

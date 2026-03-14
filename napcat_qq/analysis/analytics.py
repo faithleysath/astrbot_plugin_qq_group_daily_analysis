@@ -7,7 +7,7 @@ from collections import defaultdict
 from dataclasses import dataclass, field, replace
 from datetime import datetime
 
-from .message_types import MessageContent, MessageContentType, UnifiedMessage
+from ..core.message_types import MessageContent, MessageContentType, UnifiedMessage
 
 
 @dataclass

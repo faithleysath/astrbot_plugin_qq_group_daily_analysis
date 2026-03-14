@@ -9,17 +9,17 @@ from collections import defaultdict
 from dataclasses import dataclass
 from typing import Any
 
-from .adapter import NapCatQQAdapter
+from ..core.config import ConfigManager
+from ..core.log import logger
+from ..integration.adapter import NapCatQQAdapter
+from ..storage.sqlite import SqliteStore
 from .analytics import (
     AnalysisDomainService,
     MessageCleanerService,
     StatisticsService,
 )
-from .config import ConfigManager
 from .formatter import build_text_report
 from .incremental import IncrementalBatch, IncrementalMergeService
-from .log import logger
-from .persistence import SqliteStore
 from .providers import NoopAnalysisProvider
 
 
