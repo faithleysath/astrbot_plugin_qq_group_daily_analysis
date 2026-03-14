@@ -1,0 +1,86 @@
+[napcat]
+ws_url = "ws://127.0.0.1:3001"
+token = ""
+
+[bot]
+command_prefix = "/"
+bot_self_ids = ["123456789"]
+require_admin_for_manual_analysis = true
+admin_roles = ["owner", "admin"]
+
+[analysis]
+days = 1
+max_messages = 1000
+min_messages_threshold = 50
+group_list_mode = "whitelist"
+group_list = ["123456789"]
+output_format = "text"
+report_template = "simple"
+
+[analysis.features]
+topic_analysis_enabled = false
+user_title_analysis_enabled = false
+golden_quote_analysis_enabled = false
+
+[analysis.limits]
+max_topics = 5
+max_user_titles = 8
+max_golden_quotes = 5
+
+[schedule]
+timezone = "Asia/Shanghai"
+enable_auto_analysis = false
+auto_analysis_time = ["09:00"]
+
+[incremental]
+enabled = false
+report_immediately = false
+interval_minutes = 120
+max_daily_analyses = 8
+max_messages = 500
+min_messages = 20
+topics_per_batch = 3
+quotes_per_batch = 3
+active_start_hour = 8
+active_end_hour = 23
+stagger_seconds = 10
+
+[llm]
+api_key = ""
+base_url = ""
+api = "responses"
+model = "gpt-4o"
+topic_model = ""
+user_title_model = ""
+golden_quote_model = ""
+timeout_seconds = 30
+max_retries = 0
+backoff_seconds = 2
+topic_max_output_tokens = 12288
+user_title_max_output_tokens = 4096
+golden_quote_max_output_tokens = 4096
+
+[report]
+enable_user_card = true
+enable_base64_image = false
+pdf_output_dir = "data/reports"
+pdf_filename_format = "群聊分析报告_{group_id}_{date}.pdf"
+browser_path = ""
+
+[report.upload]
+enable_group_file_upload = false
+group_file_folder = "群聊日报"
+enable_group_album_upload = false
+group_album_name = "群聊日报"
+group_album_strict_mode = false
+
+[storage]
+sqlite_path = "data/runtime.db"
+
+[performance]
+max_concurrent_tasks = 3
+max_concurrent_llm = 3
+max_concurrent_t2i = 2
+
+[debug]
+debug_mode = false
